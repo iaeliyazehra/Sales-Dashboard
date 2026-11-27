@@ -34,7 +34,7 @@ The dashboard provides a visual approach to exploring sales performance, identif
 
 ## Live Dashboard
 
-Coming soon.
+https://sales-dashboard-insights.streamlit.app
 
 ## Conclusion
 
